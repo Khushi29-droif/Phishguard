@@ -1,0 +1,68 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard - URL Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>🛡 PhishGuard</h2>
+        <span>CYBER SECURITY SCANNER</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Detect Phishing Websites</h1>
+
+            <p>
+                Protect yourself from malicious websites.
+                Scan a URL before you click.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="urlInput"
+                    placeholder="Enter website URL..."
+                >
+
+                <button id="scanBtn" onclick="scanURL()">
+                    Scan URL
+                </button>
+            </div>
+
+            <p class="note">
+                Enter a website address to check for suspicious patterns.
+            </p>
+        </section>
+
+        <section id="result" class="result hidden">
+            <h2>Scan Results</h2>
+            <h1 id="score">0</h1>
+            <p>Risk Score / 100</p>
+            <h2 id="status"></h2>
+            <h3>Detected Issues</h3>
+            <ul id="reasons"></ul>
+        </section>
+
+        <section class="history">
+            <h2>Recent Scans</h2>
+            <ul id="history"></ul>
+        </section>
+
+    </main>
+
+    <footer>
+        PhishGuard | Cybersecurity Mini Project
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

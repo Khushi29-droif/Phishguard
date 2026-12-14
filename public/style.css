@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #111c30;
+    border-bottom: 1px solid #26364f;
+}
+
+header h2 {
+    color: #38bdf8;
+}
+
+header span {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+main {
+    width: 85%;
+    max-width: 900px;
+    margin: 60px auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 55px 25px;
+    background: #142238;
+    border: 1px solid #26364f;
+    border-radius: 15px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    color: #38bdf8;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 12px;
+    max-width: 650px;
+    margin: auto;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: #0b1120;
+    color: white;
+}
+
+button {
+    padding: 15px 25px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+.note {
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.result, .history {
+    margin-top: 30px;
+    padding: 25px;
+    background: #142238;
+    border-radius: 12px;
+    border: 1px solid #26364f;
+}
+
+.result {
+    text-align: center;
+}
+
+.result h1 {
+    font-size: 55px;
+    color: #38bdf8;
+    margin: 15px;
+}
+
+.result h3 {
+    margin-top: 25px;
+}
+
+.result ul, .history ul {
+    padding: 15px 25px;
+    text-align: left;
+}
+
+li {
+    padding: 10px;
+    color: #cbd5e1;
+}
+
+.hidden {
+    display: none;
+}
+
+.low {
+    color: #22c55e;
+}
+
+.medium {
+    color: #facc15;
+}
+
+.high {
+    color: #ef4444;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    main {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
